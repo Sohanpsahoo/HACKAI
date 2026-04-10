@@ -1,0 +1,96 @@
+# HackAI Season 2: Multi-Agent Placement & Progression Platform
+
+## Problem Statement & Context
+The goal is to build a unified, full-stack web platform addressing the complete HackAI Season 2 problem statements. It aims to empower students, college TPCs, and hiring companies by utilizing an interconnected multi-agent AI system (CrewAI) and external automation workflows (Zapier).
+
+We will combine these 4 core pillars:
+1. **AI-Powered Placement Intelligence**
+2. **Agentic AI Career Coach**
+3. **Silent & At-Risk Students Detection**
+4. **Actionable Extensions** (Smart Job Tracking, Competitions, WebRTC mock interviews, Leaderboards, etc.)
+
+---
+
+## 1. System Architecture & Tech Stack
+
+### Full-Stack Overview
+- **Frontend Framework:** Next.js (React) with TypeScript, TailwindCSS for styling.
+- **Backend Framework:** Python (FastAPI) to seamlessly integrate CrewAI. Secondary Node.js/Express server (optional) if real-time sockets and WebRTC signaling are heavily utilized.
+- **Database:** MongoDB / PostgreSQL.
+- **Realtime:** Socket.io (for live agent chat and WebRTC signaling).
+- **Agent Framework:** **CrewAI** (Python orchestration) + **Zapier** (Webhooks / NLA for actions).
+
+### Access Roles & Portals (3 Distinct Webpages)
+1. **Student Portal (`/student`):** For candidates to track jobs, talk to their AI Mentor, view their skill gap, participate in competitions, and find peermates.
+2. **College TPC Admin Portal (`/tpc-admin`):** For complete overview of batch performance, Risk Detection System (identifying drop-offs), and general analytics.
+3. **Company Portal (`/company`):** For recruiters to post job listings, launch "Unstop-Style" hackathons/competitions, and view AI-matched candidate leaderboards.
+
+---
+
+## 2. Multi-Agent Interconnectivity: CrewAI vs Zapier
+
+### How CrewAI is Used
+**CrewAI** is a Python framework that lets you build a team of specialized AI agents that share context and delegate tasks to each other. We use CrewAI to handle **internal reasoning, data analysis, and decision-making**.
+
+**The Crew:**
+- **Agent 1: The Career Coach:** Interacts directly with the student. Analyzes resumes, conducts mock interviews via text/voice, assigns daily "Leetcode-style" coding tasks.
+- **Agent 2: The Matchmaker:** Analyzes job postings from the Company portal against Student profiles, generating "ATS Match Scores" and ranking candidates on the Company side.
+- **Agent 3: The Sentinel (Risk Assessor):** Runs in the background, analyzing student activity (or lack thereof, like missing deadlines or failing mock interviews).
+
+### How Zapier is Used
+**Zapier** is used for **external execution and communication**. Rather than coding custom SMTP email protocols or SMS gateways, the CrewAI agents will trigger Zapier webhooks to execute real-world actions.
+
+**Integration Touchpoints:**
+- **Alerts:** When *Agent 3 (The Sentinel)* flags a student as "At-Risk", it hits a Zapier Webhook. Zapier then automatically sends an SMS (via Twilio plugin) to the student and an Email to the TPC Admin.
+- **Notifications:** When *Agent 2 (Matchmaker)* finds an 80%+ match for a newly posted job, it triggers Zapier to email the student a customized "Apply Now" prompt.
+- **Workflow:** You manage Zapier entirely on the Zapier website by catching these webhook payloads (e.g., `{ "student_email": "x", "reason": "risk", "message": "..." }`) and connecting them to Gmail / Slack widgets.
+
+---
+
+## 3. Detailed Feature Breakdown & Integration
+
+### A. Student Portal (`/student`)
+*   **Smart Job Tracking System (Kanban):** Drag-and-drop board for Applied → Interview → Offer.
+*   **AI Career Coach Chat:** Chat interface connected to CrewAI's *Career Coach Agent*.
+*   **Activity Gamification:** Leetcode-style activity tracking (green contribution dots) representing mock interviews done, jobs applied to, and tasks completed.
+*   **Competitions & Hackathons:** A dummy platform (inspired by Unstop) where students can register for events listed by Companies.
+*   **ProPeer Mentorship:** A module to find peermates from the same college based on shared domain interests.
+*   **WebRTC Practice:** One-click mock video interviews. Can start peer-to-peer or against an AI avatar.
+
+### B. College TPC Admin Panel (`/tpc-admin`)
+*   **Silent/At-Risk Dashboard:** Populated by CrewAI's *Sentinel Agent*. Segments students into Ready / Risky / Unprepared.
+*   **Intervention Panel:** Dashboard button to "Nudge Student", which pushes a payload to Zapier to fire off SMS/Email notifications.
+*   **Placement Analytics:** Overall success rates, domain stats, company engagement metrics.
+
+### C. Company Portal (`/company`)
+*   **Post Jobs & Competitions:** Create application funnels.
+*   **AI Matching Insights:** Replaces standard resumes. Instead of a pile of PDFs, companies see a leaderboard of students dynamically ranked by CrewAI's *Matchmaker Agent* based on ATS scoring.
+
+---
+
+## 4. Execution Phases
+
+### Phase 1: Core Setup & Auth
+- Set up FastAPI (Python) backend + Next.js frontend.
+- Establish database schema matching the 3 user roles.
+- Implement JWT Auth routing users to `/student`, `/tpc-admin`, or `/company`.
+
+### Phase 2: Agentic Setup (CrewAI)
+- Build the CrewAI Python files defining `MatchmakerAgent`, `CareerCoachAgent`, and `SentinelAgent`.
+- Establish the logic loops (e.g., Sentinel analyzes DB records for inactivity daily).
+
+### Phase 3: Platform Features (The Web App)
+- Build the Kanban Job Tracker on the frontend.
+- Build the Unstop-style Competition Listing board.
+- Integrate the Leetcode-style heatmap, populating based on DB events.
+
+### Phase 4: Integrations (Zapier & Real-time)
+- Build the WebRTC connections for Mock Interviews.
+- Create Webhook URL endpoints on Zapier.com.
+- Write backend hooks to POST to Zapier endpoints when Agent conditions validate.
+
+---
+
+## User Review Required
+> [!IMPORTANT]
+> Please review this plan! This `.md` file represents the complete blueprint for your project. I will also save a copy to your workspace root so it remains persistent across your logins!

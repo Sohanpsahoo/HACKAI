@@ -1,0 +1,148 @@
+🚀 HackAI – Refined Problem Statements 
+(TPC Focus) 
+🧠 Problem Statement 1: AI-Powered Placement 
+Intelligence Dashboard 
+🎯 (Core: Deployment + Agentic AI + Impact) 
+📌 Context: 
+Placement Cells in universities struggle to track real-time student readiness, applications, 
+and outcomes. Most systems are manual, fragmented, and reactive. 
+❗ Problem: 
+●​ No centralized visibility of: 
+○​ Student skills vs company requirements 
+○​ Application tracking 
+○​ Selection probability 
+●​ TPC teams rely on Excel/manual tracking 
+●​ Students miss deadlines, apply randomly, or lack direction 
+💡 Challenge: 
+Design an AI-powered placement dashboard that: 
+●​ Tracks student journey (skills → applications → interviews → offers) 
+●​ Uses Agentic AI to: 
+○​ Recommend companies dynamically 
+○​ Predict selection chances 
+○​ Suggest next actions (apply / upskill / mock interview) 
+●​ Provides real-time analytics to TPC 
+📊 Expected Features: 
+●​ Student + Admin dashboards 
+●​ AI recommendations engine 
+●​ Smart alerts & deadlines 
+●​ Company matching system 
+
+🎯 Impact: 
+●​ Improves placement conversion rate 
+●​ Reduces manual workload of TPC 
+●​ Enables data-driven decisions 
+ 
+🤖 Problem Statement 2: Agentic AI Career Coach for 
+Students 
+🎯 (Core: Agentic AI + Personalization + Presentation) 
+📌 Context: 
+Students receive generic training, regardless of their: 
+●​ Skill level 
+●​ Domain interest 
+●​ Placement readiness 
+❗ Problem: 
+●​ No personalized roadmap 
+●​ Weak students get lost 
+●​ Strong students remain underutilized 
+●​ TPC cannot scale mentorship 
+💡 Challenge: 
+Build an Agentic AI Career Coach that: 
+●​ Acts like a personal placement mentor 
+●​ Understands: 
+○​ Resume 
+○​ Skills 
+○​ Goals 
+●​ Creates: 
+○​ Personalized preparation plan 
+○​ Daily/weekly tasks 
+○​ Mock interview simulations 
+🧠 Agentic Behavior: 
+
+●​ Takes decisions (not just responds) 
+●​ Example: 
+○​ “You are weak in DSA → Assign practice + mock test” 
+○​ “You missed 3 deadlines → Trigger alert + notify TPC” 
+📊 Expected Features: 
+●​ Chat-based AI mentor 
+●​ Resume analysis 
+●​ Skill gap detection 
+●​ Interview simulation 
+🎯 Impact: 
+●​ Personalized guidance at scale 
+●​ Higher student confidence 
+●​ Better placement readiness 
+ 
+📉 Problem Statement 3: Silent & At-Risk Students 
+Detection System 
+🎯 (Core: Placement Impact + Analytics) 
+📌 Context: 
+A large group of students (as mentioned in your doc ) are: 
+●​ Not fully prepared 
+●​ Not completely failing 
+●​ BUT silently dropping out of placement race 
+❗ Problem: 
+●​ TPC cannot identify: 
+○​ Who needs help 
+○​ Who is inactive 
+○​ Who is at risk of not getting placed 
+●​ These students are ignored unintentionally 
+💡 Challenge: 
+
+Develop an AI-driven Early Warning System that: 
+●​ Identifies: 
+○​ Low engagement students 
+○​ Skill-gap students 
+○​ High-risk (unplaced probability) students 
+●​ Provides: 
+○​ Intervention strategies 
+○​ Alerts to TPC 
+○​ Nudges to students 
+🧠 AI Capabilities: 
+●​ Predict placement probability 
+●​ Cluster students (ready / risky / unprepared) 
+●​ Recommend actions: 
+○​ Extra training 
+○​ Mock interviews 
+○​ Domain shift 
+📊 Expected Features: 
+●​ Risk scoring dashboard 
+●​ Student segmentation 
+●​ TPC intervention panel 
+🎯 Impact: 
+●​ Increases overall placement % 
+●​ Ensures no student is left behind 
+●​ Improves institutional performance 
+ 
+🌍 Problem Statement 4: Open Innovation (TPC / 
+Placement / Career) 
+🎯 (Core: Creativity + Innovation) 
+💡 Challenge: 
+Build any innovative solution that solves a real problem in placements, careers, or student 
+employability 
+
+🔥 Ideas (optional direction): 
+●​ AI mock interview with real-time feedback 
+●​ Resume → Job auto-matching engine 
+●​ LinkedIn + GitHub profile optimizer 
+●​ Fake job detection system 
+●​ Campus hiring automation platform 
+🎯 Expectation: 
+●​ Strong use of Agentic AI 
+●​ Real-world usability 
+●​ Scalable solution 
+ 
+🏆 Evaluation Mapping (Aligned with Your 
+Marks) 
+Criteria 
+What Judges Look For 
+Deployment (20) 
+Working product (web/app), real usability 
+Presentation (20) 
+Clarity, storytelling, demo 
+Agentic AI (20) 
+Autonomous decision-making, not just chatbot 
+Placement Impact (15) 
+Real improvement in TPC/student outcomes 
+Innovation / Execution (Remaining) Creativity + completeness 
+ 
+ 
