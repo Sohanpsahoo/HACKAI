@@ -10,3 +10,10 @@ ai_server/venv/
 # IDEs
 .vscode/
 .idea/
+
+# Temp and Output Files
+~$*
+*_out.txt
+*.log
+*.zip
+*.tar.gz
